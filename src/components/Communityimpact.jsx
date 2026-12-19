@@ -8,7 +8,7 @@ export default function CommunityImpact() {
     <section className="impact-teaser" aria-labelledby="impact-t">
       <Reveal className="impact-teaser-grid">
         <div className="impact-teaser-copy">
-          <p className="impact-eyebrow">07 / Community Impact</p>
+          <p className="impact-eyebrow">Community Impact</p>
           <h2 id="impact-t">Beyond the code.</h2>
           <p className="impact-kicker">Community Development Project<br />Rotary Club of Banga × LPU</p>
           <p>Beyond building for the web, I had the opportunity to contribute to a real community development initiative through LPU and Rotary Club of Banga.</p>
